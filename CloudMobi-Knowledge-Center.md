@@ -1,12 +1,12 @@
 ## CloudMobi SDK for iOS
-* [CloudMobi iOS Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/ios-sdk.md)
+  * [CloudMobi iOS Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/ios-sdk.md)
   * [CloudMobi iOS SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/(CT)iOS-SDK.zip)
 * Mediation Partners
   * [Integrating Admob Mediation]()
   * [Integrating Mopub Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Mopub-iOS.md)
 
 ## CloudMobi SDK for Android
-* [CloudMobi Android Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/android-sdk.md)
+  * [CloudMobi Android Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/android-sdk.md)
   * [CloudMobi Android SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/AndroidSDK.zip)
 * Mediation Partners
   * [Integrating Admob Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/AdMob_Mediation_Integration_Guide_For_Android.md)
