@@ -2,27 +2,27 @@
 
 * Basic Integration Guide
   * [CloudMobi iOS Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/ios-sdk.md)
-  * [CloudMobi iOS SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/(CT)iOS-SDK.zip)
+  * [Cloudmobi iOS SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/(CT)iOS-SDK.zip)
 
 * Mediation Partners
   * [Integrating Admob Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Admob_Mediation_Integration_iOS.md)
   * [Integrating Mopub Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Mopub-iOS.md)
 
 
-## CloudMobi SDK for Android
+## Cloudmobi SDK for Android
 
 * Basic Integration Guide
-  * [CloudMobi Android Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/android-sdk.md)
-  * [CloudMobi Android SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/AndroidSDK.zip)
+  * [Cloudmobi Android Integration Guide](https://github.com/cloudmobi/AndroidSDK/blob/master/AndroidSDK_Integration_Guide.md)
+  * [Cloudmobi Android SDK Download](https://github.com/cloudmobi/AndroidSDK/blob/master/AndroidSDK.zip)
 
 * Mediation Partners
-  * [Integrating Admob Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/AdMob_Mediation_Integration_Guide_For_Android.md)
-  * [Integrating Mopub Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Mopub-Android.md)
+  * [Integrating Admob Mediation](https://github.com/cloudmobi/AndroidSDK/blob/master/AdMob_Mediation_Integration_Guide_For_Android.md)
+  * [Integrating Mopub Mediation](https://github.com/cloudmobi/AndroidSDK/blob/master/Mopub_Mediation_Integration_Guide_For_Android.md)
 
 
-## CloudMobi SDK for Unity
-* [CloudMobi Unity Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/u3d-sdk.md)
-* [CloudMobi Unity Plugin Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/U3D-CTServiceSDK.unitypackage.zip)
+## Cloudmobi SDK for Unity
+* [Cloudmobi Unity Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/u3d-sdk.md)
+* [Cloudmobi Unity Plugin Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/U3D-CTServiceSDK.unitypackage.zip)
 
 
 ## Reporting API for Publisher
