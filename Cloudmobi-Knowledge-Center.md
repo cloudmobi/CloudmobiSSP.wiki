@@ -1,8 +1,8 @@
 ## Cloudmobi SDK for iOS
 
 * Basic Integration Guide
-  * [Cloudmobi iOS Integration Guide](https://github.com/cloudmobi/CloudmobiSSP/blob/master/ios-sdk.md)
-  * [Cloudmobi iOS SDK Download](https://github.com/cloudmobi/CloudmobiSSP/blob/master/(CT)iOS-SDK.zip)
+  * [Cloudmobi iOS Integration Guide](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Integration_Guide(EN).md)
+  * [Cloudmobi iOS SDK Download](https://github.com/cloudmobi/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
   * [iOS Release Notes](https://github.com/cloudmobi/CloudmobiSSP/blob/master/iOS_SDK_Release_Notes.md)
 
 * Mediation Partners
