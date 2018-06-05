@@ -6,8 +6,8 @@
   * [iOS Release Notes](https://github.com/cloudmobi/CloudmobiSSP/blob/master/iOS_SDK_Release_Notes.md)
 
 * Mediation Partners
-  * [Integrating Admob Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Admob_Mediation_Integration_iOS.md)
-  * [Integrating Mopub Mediation](https://github.com/cloudmobi/CloudmobiSSP/blob/master/Mopub-iOS.md)
+  * [Integrating Admob Mediation](https://github.com/cloudmobi/iOS-SDK/blob/master/Admob_Mediation_Integration_iOS.md)
+  * [Integrating Mopub Mediation](https://github.com/cloudmobi/iOS-SDK/blob/master/Mopub-iOS_mediation.md)
 
 
 ## Cloudmobi SDK for Android
