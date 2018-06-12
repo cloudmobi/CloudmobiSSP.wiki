@@ -2,7 +2,7 @@
 
 * Basic Integration Guide
   * [Cloudmobi iOS Integration Guide](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Integration_Guide(EN).md)
-  * [Cloudmobi iOS SDK Download](https://github.com/cloudmobi/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
+  * [Cloudmobi iOS SDK Download, please read document before integrating SDK ](https://github.com/cloudmobi/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
   * [iOS Release Notes](https://github.com/cloudmobi/CloudmobiSSP/blob/master/iOS_SDK_Release_Notes.md)
 
 * Mediation Partners
@@ -14,7 +14,7 @@
 
 * Basic Integration Guide
   * [Cloudmobi Android Integration Guide](https://github.com/cloudmobi/AndroidSDK/blob/master/AndroidSDK_Integration_Guide.md)
-  * [Cloudmobi Android SDK Download](https://github.com/cloudmobi/AndroidSDK/blob/master/AndroidSDK.zip)
+  * [Cloudmobi Android SDK Download,please read document before integrating SDK](https://github.com/cloudmobi/AndroidSDK/blob/master/AndroidSDK.zip)
   * [Android Release Notes](https://github.com/cloudmobi/AndroidSDK/blob/master/Android_SDK_Release_Notes.md)
 
 * Mediation Partners
