@@ -3,7 +3,7 @@
 * Basic Integration Guide
   * [Cloudmobi iOS Integration Guide](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Integration_Guide(EN).md)
   * [Cloudmobi iOS SDK Download(please read integration guide first) ](https://github.com/cloudmobi/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
-  * [iOS Release Notes](https://github.com/cloudmobi/CloudmobiSSP/blob/master/iOS_SDK_Release_Notes.md)
+  * [iOS Release Notes](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Release_Notes.md)
 
 * Mediation Partners
   * [Integrating Admob Mediation](https://github.com/cloudmobi/iOS-SDK/blob/master/Admob_Mediation_Integration_iOS.md)
