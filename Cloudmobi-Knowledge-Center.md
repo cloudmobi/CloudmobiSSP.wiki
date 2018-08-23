@@ -31,4 +31,5 @@
 ## Reporting API for Publisher
 * [Reporting API 2.0](https://github.com/cloudmobi/Report-API/blob/master/Cloudmobi_Report_API_V2_en.md)
 
-
+## FAQ
+* [FAQs for SDK integration and Dashboard ](https://github.com/cloudmobi/CloudmobiSSP/blob/master/FAQ.md)
